@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f5f0">
+    <meta name="description" content="Thoughtful everyday objects, made to be kept.">
+    <title>Goodform — Objects for everyday</title>
+    <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/static/styles.css">
+    <script src="/static/app.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">A little more considered. A little less ordinary.</div>
+    <header class="site-header">
+      <a class="wordmark" href="/" aria-label="Goodform home">goodform<span>.</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#shop">Shop all</a>
+        <a href="#story">Our approach</a>
+      </nav>
+      <div class="header-actions">
+        <label class="currency-picker">
+          <span class="sr-only">Display currency</span>
+          <select id="currency" aria-label="Display currency">
+            <option value="USD">USD $</option>
+            <option value="EUR">EUR €</option>
+            <option value="GBP">GBP £</option>
+            <option value="CAD">CAD $</option>
+            <option value="AUD">AUD $</option>
+            <option value="JPY">JPY ¥</option>
+          </select>
+        </label>
+        <button class="bag-button" id="open-cart" type="button" aria-label="Open shopping bag">
+          Bag <span id="bag-count">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="story">
+        <div class="hero-copy">
+          <p class="eyebrow">Useful things, beautifully made</p>
+          <h1>Make room<br>for <em>the good</em> stuff.</h1>
+          <p class="hero-description">Everyday essentials with a little more thought behind them. Made for living in, not just looking at.</p>
+          <a class="text-link" href="#shop">Find your new favorite <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="hero-art" aria-label="Still life of thoughtfully designed everyday objects" role="img">
+          <div class="sun-disc"></div>
+          <div class="hero-vase"></div>
+          <div class="hero-book book-one"></div>
+          <div class="hero-book book-two"></div>
+          <span class="art-caption">Form follows feeling<br>Vol. 01 — Objects</span>
+        </div>
+        <div class="hero-index">01 / 03</div>
+      </section>
+
+      <section class="shop-section" id="shop">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">The considered collection</p>
+            <h2>Small things. <em>Big keepers.</em></h2>
+          </div>
+          <p class="section-note">Thoughtfully chosen, ready for everyday.</p>
+        </div>
+        <p class="status-message" id="status-message" role="status" hidden></p>
+        <div class="product-grid" id="product-grid" aria-live="polite">
+          <p class="loading-message">Gathering the good things…</p>
+        </div>
+      </section>
+
+      <section class="promise">
+        <span class="promise-mark" aria-hidden="true">✳</span>
+        <p>Buy less, love it longer.</p>
+        <span class="promise-detail">Good design is the kind you keep.</span>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark" href="/">goodform<span>.</span></a>
+      <p>Everyday, with intention.</p>
+      <span>© 2026 Goodform</span>
+    </footer>
+
+    <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping bag" aria-modal="true" role="dialog" hidden>
+      <div class="drawer-heading">
+        <div>
+          <p class="eyebrow">Your good things</p>
+          <h2>Your bag <span id="drawer-count">(0)</span></h2>
+        </div>
+        <button class="close-button" id="close-cart" type="button" aria-label="Close shopping bag">×</button>
+      </div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-empty" id="cart-empty">
+        <p>Your bag is taking a breather.</p>
+        <button class="text-link" id="keep-browsing" type="button">Keep browsing <span aria-hidden="true">↗</span></button>
+      </div>
+      <div class="cart-summary" id="cart-summary" hidden>
+        <div class="subtotal-row"><span>Subtotal</span><strong id="cart-total"></strong></div>
+        <p>Shipping and any applicable taxes are calculated separately.</p>
+        <button class="checkout-button" id="checkout" type="button">Continue to secure checkout <span aria-hidden="true">↗</span></button>
+        <p class="payment-note">Bitcoin checkout is securely hosted by Coinbase Commerce.</p>
+      </div>
+    </aside>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
